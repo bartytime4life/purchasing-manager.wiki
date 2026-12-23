@@ -1,0 +1,1 @@
+[Barta AI Solutions LLC](https://bartaaisolutions.com/) · [Guide sources](https://github.com/bartytime4life/purchasing-manager/tree/c360b85d1d20dfdae55eb77a6114c08f6540a7f1/docs/guide) · Examples use fictional records.
