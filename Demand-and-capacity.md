@@ -20,7 +20,7 @@ Stock, deliveries and issued orders update the plan by themselves, so a row disa
 
 > **Tip**
 >
-> The separate [Production Demand Desk](https://github.com/bartytime4life/purchasing-manager/wiki/Connect-the-suite#production-demand-desk) app does more: it takes customer orders from Sales and sends each production need straight to **Requisitions**. Use that one if you run the whole suite.
+> The separate [Production Demand Desk](https://github.com/bartytime4life/purchasing-manager/wiki/Connect-the-suite#production-demand-desk) app does more: it takes customer orders from Sales and sends each production need straight to **Requisitions**. Use that one if you run the whole suite. Once it shares its needs, no new plan can be loaded here.
 
 ## Demand intelligence
 
