@@ -2,6 +2,10 @@
 
 The newest changes come first. With the business suite installed, updates [arrive by themselves](https://github.com/bartytime4life/purchasing-manager/wiki/Install-and-update#updates). The number after an entry leads to the full story with every line that changed.
 
+## December 24, 2026
+
+- **Budgets** also lists the account budgets that someone shares in Ledger, with their period and amount. They are shown for reference and don't limit orders.
+
 ## December 23, 2026
 
 **For everyone**

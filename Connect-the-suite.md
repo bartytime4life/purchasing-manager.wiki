@@ -13,7 +13,7 @@ All apps run on the same PC and use **one shared folder** on its own disk. Each 
 | [Sales](https://github.com/bartytime4life/Sales) | The customer order that each part is for, through the Demand Desk | Stock, requests and orders, to answer customers |
 | [Production Demand Desk](https://github.com/bartytime4life/production-demand-desk) | The parts production needs, and when | Stock, open orders and costs, to plan with |
 | [Shipping & Receiving](https://github.com/bartytime4life/bartytime4life-Shipping---Receiving) | What reached the dock and what went back to a vendor | The orders to expect |
-| [Ledger](https://github.com/bartytime4life/Accounting) | Each bill with its amount, due date and status | Orders and receipts, to enter and check bills |
+| [Ledger](https://github.com/bartytime4life/Accounting) | Each bill with its amount, due date and status, and the budgets you choose to share | Orders and receipts, to enter and check bills |
 | [Operations](https://github.com/bartytime4life/Operations) | Nothing. It only checks | Everything shared, to compare it with the other apps |
 | [Workflow](https://github.com/bartytime4life/Workflow) | Nothing. It only reminds | Open requests, late orders and arrivals to post, as tasks |
 
@@ -70,7 +70,7 @@ foreach ($app in "PURCHASING", "DESK", "SHIPPING", "LEDGER", "SALES", "OPERATION
 }
 ```
 
-Then sign out of Windows and back in, and **open every app once** from **Start → Business Suite**. The daily backup expects a record from each of them. Until all have been opened, it reports what is missing, and automatic updates wait.
+Then sign out of Windows and back in, and open the apps you use from **Start → Business Suite**. The daily backup lists an app you have never opened as having no data yet. An older backup app reports it as missing instead, and automatic updates wait. If that happens, open the app it names and back up again.
 
 If you ever set `PURCHASING_DB` for this app, delete it. It takes priority over the shared folder.
 
@@ -92,6 +92,7 @@ Purchasing Manager also has a smaller planner of its own, under **Demand Desk** 
 1. Open **Ledger**. With the shared folder set, it starts in the edition that works with the other apps.
 2. Create the company, then choose **Settings → Purchasing Manager → Read orders**.
 3. Enter vendor bills under **Bills → Orders** from now on. Purchasing Manager shows them, and does not take new bills itself.
+4. To see a budget from Ledger here, open it there under **Budgets** and tick the box that shares it. It is then listed under [Budgets](https://github.com/bartytime4life/purchasing-manager/wiki/Budgets-and-reports#budgets-from-ledger).
 
 #### Shipping & Receiving
 
