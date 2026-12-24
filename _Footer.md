@@ -1,1 +1,3 @@
-[Barta AI Solutions LLC](https://bartaaisolutions.com/) · [Guide sources](https://github.com/bartytime4life/purchasing-manager/tree/c360b85d1d20dfdae55eb77a6114c08f6540a7f1/docs/guide) · Examples use fictional records.
+<!-- Made from scripts/wiki.mjs. Change it there, because this page is replaced. -->
+
+[Purchasing Manager](https://github.com/bartytime4life/purchasing-manager) by [Barta AI Solutions LLC](https://bartaaisolutions.com/#contact). Every record in the pictures is made up. These pages come from the [guides in the repository](https://github.com/bartytime4life/purchasing-manager/tree/main/docs), so please change them there.
