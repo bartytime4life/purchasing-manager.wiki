@@ -2,6 +2,10 @@
 
 The newest changes come first. With the business suite installed, updates [arrive by themselves](https://github.com/bartytime4life/purchasing-manager/wiki/Install-and-update#updates). The number after an entry leads to the full story with every line that changed.
 
+## Not released yet
+
+- An Admin can make a [recovery code](https://github.com/bartytime4life/purchasing-manager/wiki/People-and-access#forgotten-passwords) under **Settings** and use it to choose a new password after a lost one. Until now nobody could let the only Admin back in.
+
 ## December 24, 2026
 
 - Workflow can tell the approver when an order still needs a second approval, tell the buyer when an approved order is ready to issue, and list stock counts that wait for approval. The [shared files](https://github.com/bartytime4life/purchasing-manager/wiki/Shared-files-in-detail) now say so.
